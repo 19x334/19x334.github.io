@@ -25,6 +25,14 @@
     font-family: Timess;
     src: url(/css/Times.ttf);
 }
+@font-face {
+    font-family: Tangerine-Bold;
+    src: url('/css/Tangerine-Bold.ttf');
+}
+@font-face {
+    font-family: Tangerine-Regular;
+    src: url('/css/Tangerine-Regular.ttf');
+}
 
 :root {
 	--lineHeight: 92px;
